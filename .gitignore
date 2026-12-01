@@ -1,4 +1,5 @@
 config/social_api.json
+output/videos/*.mp4
 __pycache__/
 *.pyc
 .DS_Store
