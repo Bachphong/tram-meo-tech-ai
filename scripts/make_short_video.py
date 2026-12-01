@@ -373,13 +373,67 @@ VIDEO_SPECS = [
             },
         ],
     },
+    {
+        "filename": "video_04_cong_cu_ai.mp4",
+        "cover": "cover-ai-tools.jpg",
+        "cta": "Lưu combo 4 công cụ & xem chi tiết tại Bio Trạm Mẹo Tech!",
+        "scenes": [
+            {
+                "badge": "CÔNG CỤ AI MIỄN PHÍ",
+                "headline": "Đừng tốn tiền mua chục gói AI rời rạc!",
+                "subtext": "Chỉ cần kết hợp đúng 4 công cụ có bản miễn phí này là làm việc nhanh gấp đôi.",
+                "voice": "Đừng tốn cả triệu mỗi tháng mua hàng chục ứng dụng AI rời rạc! Chỉ cần kết hợp đúng bộ bốn công cụ có bản miễn phí này là đủ xử lý tám mươi phần trăm việc văn phòng và làm nội dung mỗi ngày.",
+            },
+            {
+                "badge": "CÔNG CỤ 1 & 2",
+                "headline": "Trợ lý AI nghiên cứu + Kho Notion",
+                "subtext": "Tóm tắt tài liệu, lên dàn ý nhanh rồi lưu lịch nội dung gọn gàng vào Notion.",
+                "voice": "Đầu tiên, dùng trợ lý AI tổng hợp để tóm tắt tài liệu và lên dàn ý bài viết, sau đó lưu toàn bộ ý tưởng và lịch đăng bài tập trung vào Notion hoàn toàn miễn phí.",
+            },
+            {
+                "badge": "CÔNG CỤ 3 & 4",
+                "headline": "Thiết kế Canva + Tự động hóa",
+                "subtext": "Dựng ảnh bìa đồng bộ trong 5 phút và để AI lo phần nháp, bạn giữ góc nhìn thật!",
+                "voice": "Tiếp theo, dùng Canva để dựng ảnh bìa đồng bộ chỉ trong năm phút. Nhớ nguyên tắc vàng: để AI làm tám mươi phần trăm phần nháp, còn bạn thêm hai mươi phần trăm trải nghiệm thực tế để giữ chân người xem lâu dài nhé!",
+            },
+        ],
+    },
+    {
+        "filename": "video_05_san_sale_cuoi_nam.mp4",
+        "cover": "cover-desk-setup.jpg",
+        "cta": "Xem Kho Deal Shopee Mall chuẩn giá ở Bình luận / Bio!",
+        "scenes": [
+            {
+                "badge": "MẸO SĂN SALE 12.12",
+                "headline": "Đồ công nghệ giảm 50% có rẻ thật không?",
+                "subtext": "Kiểm tra ngay 3 nguyên tắc này trước khi bấm thanh toán dịp sale cuối năm!",
+                "voice": "Mùa sale cuối năm giảm năm mươi phần trăm tràn ngập khắp sàn, nhưng làm sao biết món nào rẻ thật hay bị nâng giá gốc lên rồi mới giảm? Nhớ ngay ba nguyên tắc này trước khi chốt đơn nhé!",
+            },
+            {
+                "badge": "NGUYÊN TẮC 1 & 2",
+                "headline": "Chọn Shopee Mall & Áp chồng 3 tầng mã",
+                "subtext": "Linh kiện SSD, RAM, Hub Type-C luôn ưu tiên Mall + chồng mã Shop, mã Sàn, Freeship.",
+                "voice": "Một là với ổ cứng SSD, thanh RAM hay Hub chuyển đổi, luôn ưu tiên gian hàng chính hãng Mall để bảo hành chuẩn. Hai là luôn áp chồng đủ ba tầng voucher gồm mã của Shop, mã toàn sàn theo khung giờ và mã miễn phí vận chuyển.",
+            },
+            {
+                "badge": "NGUYÊN TẮC 3",
+                "headline": "Đọc đánh giá 2–3 sao có ảnh thật trước!",
+                "subtext": "Xem kỹ nhược điểm thực tế trước khi mua. Kho Deal Mall chọn lọc có sẵn ở Bio!",
+                "voice": "Ba là hãy lọc đọc bình luận hai đến ba sao kèm ảnh chụp thực tế để biết rõ nhược điểm sản phẩm trước khi mua. Mình đã lọc sẵn danh sách phụ kiện Mall chuẩn giá ngay dưới bình luận và trên Bio cho anh em tiện tham khảo nhé!",
+            },
+        ],
+    },
 ]
 
 
 def main() -> None:
     for spec in VIDEO_SPECS:
+        out_p = OUT_DIR / spec["filename"]
+        if out_p.exists() and out_p.stat().st_size > 100_000:
+            print(f"[SKIP] Đã có sẵn: {out_p.name} ({out_p.stat().st_size / (1024*1024):.2f} MB)")
+            continue
         build_video(spec)
-    print(f"\nHOÀN TẤT! Đã xuất {len(VIDEO_SPECS)} video dọc 9:16 tại: {OUT_DIR}")
+    print(f"\nHOÀN TẤT! Đã sẵn sàng đủ {len(VIDEO_SPECS)} video dọc 9:16 tại: {OUT_DIR}")
 
 
 if __name__ == "__main__":
