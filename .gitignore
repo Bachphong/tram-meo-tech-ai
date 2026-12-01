@@ -1,0 +1,5 @@
+config/social_api.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

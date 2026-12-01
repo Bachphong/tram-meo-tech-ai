@@ -1,0 +1,15 @@
+Máy Windows 11 tự dưng ì ạch, mở Chrome là giật? Khoan vội cài lại Win — thử ngay 5 nút bật/tắt có sẵn này mất chưa tới 5 phút!
+
+Máy tính khởi động chậm, quạt kêu to dù chỉ mở vài tab trình duyệt? Áp dụng ngay 5 thiết lập có sẵn trên Windows 11 dưới đây để máy mượt hơn thấy rõ.
+
+Tóm tắt nhanh:
+✅ 1. Tắt ứng dụng tự khởi động cùng Windows
+✅ Bấm `Ctrl + Shift + Esc` để mở Task Manager.
+✅ Chuyển sang tab Startup apps.
+✅ Nhấp chuột phải chọn Disable những app không cần chạy ngay khi bật máy (giữ lại Windows Security và driver âm thanh/mạng).
+✅ 2. Bật Storage Sense tự dọn rác định kỳ
+
+💾 Lưu lại bài này để dùng lúc cần!
+🔗 Xem danh sách công cụ & phụ kiện chuẩn giá tại Link trên Bio.
+
+#meomaytinh #windows11 #congnghe #thuthuatpc #toiuumaytinh

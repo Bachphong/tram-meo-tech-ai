@@ -1,0 +1,14 @@
+{
+  "_huong_dan": "Sao chép tệp này thành `social_api.json` (KHÔNG đẩy `social_api.json` lên GitHub công khai!) rồi điền token chính chủ từ Meta for Developers.",
+  "facebook": {
+    "enabled": false,
+    "page_id": "DIEN_PAGE_ID_CUA_ANH",
+    "page_access_token": "DIEN_PAGE_ACCESS_TOKEN"
+  },
+  "instagram": {
+    "enabled": false,
+    "ig_user_id": "DIEN_IG_BUSINESS_ACCOUNT_ID",
+    "access_token": "DIEN_PAGE_ACCESS_TOKEN",
+    "public_image_base_url": "https://USERNAME.github.io/REPO_NAME"
+  }
+}

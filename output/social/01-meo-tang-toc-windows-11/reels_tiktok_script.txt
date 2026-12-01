@@ -1,0 +1,16 @@
+KỊCH BẢN VIDEO NGẮN (REELS / TIKTOK — 45 GIÂY)
+Chủ đề: 5 cách tăng tốc Windows 11 rõ rệt trong 5 phút (không cần cài phần mềm rác)
+Ảnh bìa gợi ý: assets/images/cover-windows-speed.jpg
+
+[00:00 - 00:04 | HOOK — CHỮ TO GIỮA MÀN HÌNH]
+Lời thoại: "Windows 11 chạy chậm rì mà bạn vẫn cài mấy phần mềm dọn rác nặng máy? Tắt ngay 5 mục có sẵn này xem khác biệt liền!"
+Hình ảnh: Quay cận cảnh màn hình máy tính / góc bàn làm việc thật.
+
+[00:05 - 00:35 | NỘI DUNG CHÍNH — 3 Ý GỌN]
+- Ý 1: 1. Tắt ứng dụng tự khởi động cùng Windows
+- Ý 2: Bấm `Ctrl + Shift + Esc` để mở Task Manager.
+- Ý 3: Chuyển sang tab Startup apps.
+Gợi ý dựng: Mỗi ý hiện chữ nổi 3-5 chữ + quay màn hình thao tác thực tế.
+
+[00:36 - 00:45 | KÊU GỌI HÀNH ĐỘNG (CTA)]
+Lời thoại: "Anh em muốn mình gửi danh sách chi tiết và link đồ chuẩn giá thì bấm lưu video hoặc xem ngay trong phần Bio / bình luận ghim nhé!"

@@ -1,0 +1,61 @@
+{
+  "_huong_dan": "Thay các URL mẫu bên dưới bằng link Shopee Affiliate / TikTok Shop / AccessTrade / SaaS Affiliate thật của anh, rồi chạy `python scripts/run_all.py` để tự động cập nhật toàn bộ web và gói bài đăng.",
+  "links": {
+    "ssd-nvme-1tb": {
+      "name": "Ổ cứng SSD NVMe PCIe Gen4 1TB (Tốc độ cao, nâng cấp PC/Laptop)",
+      "platform": "Shopee Affiliate",
+      "price_hint": "~1.450.000đ - 1.850.000đ",
+      "badge": "Bán chạy",
+      "url": "https://shopee.vn/search?keyword=ssd+nvme+1tb"
+    },
+    "ram-ddr4-16gb": {
+      "name": "Thanh RAM Laptop/PC 16GB DDR4 3200MHz chính hãng",
+      "platform": "Shopee Affiliate",
+      "price_hint": "~750.000đ - 950.000đ",
+      "badge": "Đáng nâng cấp",
+      "url": "https://shopee.vn/search?keyword=ram+16gb+ddr4+3200"
+    },
+    "den-treo-man-hinh": {
+      "name": "Đèn treo màn hình chống chói bảo vệ mắt (có chỉnh nhiệt độ màu)",
+      "platform": "Shopee Affiliate",
+      "price_hint": "~290.000đ - 490.000đ",
+      "badge": "Dưới 500K",
+      "url": "https://shopee.vn/search?keyword=den+treo+man+hinh+may+tinh"
+    },
+    "hub-typec-7in1": {
+      "name": "Hub chuyển đổi USB-C 7-in-1 vỏ nhôm (HDMI 4K, PD 100W, USB 3.0)",
+      "platform": "Shopee Affiliate",
+      "price_hint": "~250.000đ - 420.000đ",
+      "badge": "Gọn bàn",
+      "url": "https://shopee.vn/search?keyword=hub+type+c+7+in+1"
+    },
+    "gia-do-laptop-nhom": {
+      "name": "Giá đỡ Laptop hợp kim nhôm gấp gọn tản nhiệt tốt",
+      "platform": "Shopee Affiliate",
+      "price_hint": "~160.000đ - 280.000đ",
+      "badge": "Giá mềm",
+      "url": "https://shopee.vn/search?keyword=gia+do+laptop+nhom"
+    },
+    "ban-phim-co-mini": {
+      "name": "Bàn phím cơ 75% không dây 3 chế độ (Bluetooth / 2.4G / Dây)",
+      "platform": "Shopee Affiliate",
+      "price_hint": "~450.000đ - 850.000đ",
+      "badge": "Gõ sướng",
+      "url": "https://shopee.vn/search?keyword=ban+phim+co+khong+day+75"
+    },
+    "notion-ai-workspace": {
+      "name": "Notion - Không gian ghi chú & quản lý công việc tích hợp AI",
+      "platform": "SaaS Affiliate",
+      "price_hint": "Miễn phí / Gói Plus",
+      "badge": "Công cụ AI",
+      "url": "https://www.notion.so/"
+    },
+    "canva-pro-design": {
+      "name": "Canva - Thiết kế ảnh bìa, bài đăng Facebook & Instagram nhanh gọn",
+      "platform": "SaaS Affiliate",
+      "price_hint": "Miễn phí / Pro",
+      "badge": "Thiết kế nhanh",
+      "url": "https://www.canva.com/"
+    }
+  }
+}
