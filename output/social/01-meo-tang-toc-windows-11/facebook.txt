@@ -16,5 +16,5 @@ Anh em hay gặp tình trạng này không? Bình luận bên dưới để mìn
 ---
 [BÌNH LUẬN GHIM — DÁN DƯỚI COMMENT ĐỂ KHÔNG BỊ BÓP TƯƠNG TÁC]
 📖 Xem bài hướng dẫn đầy đủ: https://bachphong.github.io/tram-meo-tech-ai/posts/01-meo-tang-toc-windows-11/
-👉 Ổ cứng SSD NVMe PCIe Gen4 1TB (Tốc độ cao, nâng cấp PC/Laptop) (~1.450.000đ - 1.850.000đ): https://bachphong.github.io/tram-meo-tech-ai/go/ssd-nvme-1tb/
-👉 Thanh RAM Laptop/PC 16GB DDR4 3200MHz chính hãng (~750.000đ - 950.000đ): https://bachphong.github.io/tram-meo-tech-ai/go/ram-ddr4-16gb/
+👉 Ổ Cứng SSD NVMe KIOXIA Exceria G3 PLUS 1TB/2TB Gen 4 (5000MB/s, BH 5 Năm — Mall) (Từ ~1.5tr - 5.75tr (tùy bản 1TB/2TB)): https://bachphong.github.io/tram-meo-tech-ai/go/ssd-nvme-1tb/
+👉 RAM PC OCPC XT II Black 16GB DDR4 3200MHz Có Tản Nhiệt (BH 36 Tháng) (Tham khảo ~3.090.000đ (xem mã giảm)): https://bachphong.github.io/tram-meo-tech-ai/go/ram-ddr4-16gb/

@@ -1,13 +1,13 @@
 ---
 slug: 02-top-phu-kien-ban-lam-viec-duoi-500k
-title: 4 món phụ kiện bàn làm việc dưới 500K đáng tiền nhất cho dân máy tính
+title: 4 món phụ kiện bàn làm việc đáng tiền nhất cho dân máy tính (từ 177K)
 date: 2026-12-01
 category: Phụ kiện & Setup
-summary: Không cần đầu tư hàng chục triệu để góc máy gọn và đỡ mỏi mắt. Chỉ với ngân sách dưới 500K mỗi món, 4 phụ kiện này thay đổi trải nghiệm ngồi máy tính mỗi ngày.
+summary: Không cần đầu tư hàng chục triệu để góc máy gọn và đỡ mỏi mắt. Chỉ cần ưu tiên đúng 4 phụ kiện thực dụng từ 177K này là trải nghiệm ngồi máy tính khác hẳn.
 image: cover-desk-setup.jpg
-affiliate_ids: den-treo-man-hinh, hub-typec-7in1, gia-do-laptop-nhom, ban-phim-co-mini
-fb_hook: Ngồi máy tính 6–8 tiếng mỗi ngày mà hay mỏi cổ, cay mắt, dây nhợ rối tung? Đây là 4 món đồ dưới 500K thực sự đáng mua (không phải đồ trang trí vô ích)!
-video_hook: Nếu bàn làm việc của bạn đang vừa chật vừa tối, đừng mua đồ decor vội — ưu tiên đúng 4 món dưới 500K này trước!
+affiliate_ids: gia-do-laptop-nhom, den-treo-man-hinh, hub-typec-7in1, ban-phim-co-mini
+fb_hook: Ngồi máy tính 6–8 tiếng mỗi ngày mà hay mỏi cổ, cay mắt, dây nhợ rối tung? Đây là 4 món phụ kiện thực dụng từ 177K đáng mua nhất (không phải đồ trang trí vô ích)!
+video_hook: Nếu bàn làm việc của bạn đang vừa chật vừa tối, đừng mua đồ decor vội — ưu tiên đúng 4 món phụ kiện từ 177K này trước!
 ig_hashtags: #desksetup #phukienmaytinh #goclamviec #reviewcongnghe #sanphamtienich
 ---
 
