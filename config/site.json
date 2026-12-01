@@ -1,10 +1,10 @@
-﻿{
+{
     "site_name":  "Trạm Mẹo Tech \u0026 AI",
     "tagline":  "Mẹo máy tính thực chiến, công cụ AI miễn phí \u0026 phụ kiện đáng tiền",
     "description":  "Chia sẻ mẹo tối ưu Windows/PC, ứng dụng AI dễ dùng cho công việc và đánh giá phụ kiện công nghệ chọn lọc.",
     "language":  "vi",
     "author":  "Trạm Mẹo Tech \u0026 AI",
-    "base_url":  "https://Bachphong.github.io/tram-meo-tech-ai",
+    "base_url":  "https://bachphong.github.io/tram-meo-tech-ai",
     "disclosure":  "Bài viết có thể chứa liên kết tiếp thị liên kết (Affiliate). Nếu bạn mua qua link, kênh sẽ nhận một khoản hoa hồng nhỏ mà không làm tăng giá sản phẩm của bạn.",
     "social":  {
                    "facebook":  "https://facebook.com/",

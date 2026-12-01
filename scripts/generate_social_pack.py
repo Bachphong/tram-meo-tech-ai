@@ -32,8 +32,8 @@ def extract_bullets(md_text: str, limit: int = 5) -> list[str]:
 
 
 def generate_all() -> None:
-    site = json.loads((CONFIG_DIR / "site.json").read_text(encoding="utf-8"))
-    aff_links = json.loads((CONFIG_DIR / "affiliate_links.json").read_text(encoding="utf-8")).get("links", {})
+    site = json.loads((CONFIG_DIR / "site.json").read_text(encoding="utf-8-sig"))
+    aff_links = json.loads((CONFIG_DIR / "affiliate_links.json").read_text(encoding="utf-8-sig")).get("links", {})
     base_url = site.get("base_url", "").rstrip("/")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)

@@ -15,8 +15,8 @@ Anh em hay gặp tình trạng này không? Bình luận bên dưới để mìn
 
 ---
 [BÌNH LUẬN GHIM — DÁN DƯỚI COMMENT ĐỂ KHÔNG BỊ BÓP TƯƠNG TÁC]
-📖 Xem bài hướng dẫn đầy đủ: [Link bài Blog: posts/05-kinh-nghiem-san-sale-do-cong-nghe-cuoi-nam/]
-👉 Ổ cứng SSD NVMe PCIe Gen4 1TB (Tốc độ cao, nâng cấp PC/Laptop) (~1.450.000đ - 1.850.000đ): https://shopee.vn/search?keyword=ssd+nvme+1tb
-👉 Đèn treo màn hình chống chói bảo vệ mắt (có chỉnh nhiệt độ màu) (~290.000đ - 490.000đ): https://shopee.vn/search?keyword=den+treo+man+hinh+may+tinh
-👉 Hub chuyển đổi USB-C 7-in-1 vỏ nhôm (HDMI 4K, PD 100W, USB 3.0) (~250.000đ - 420.000đ): https://shopee.vn/search?keyword=hub+type+c+7+in+1
-👉 Bàn phím cơ 75% không dây 3 chế độ (Bluetooth / 2.4G / Dây) (~450.000đ - 850.000đ): https://shopee.vn/search?keyword=ban+phim+co+khong+day+75
+📖 Xem bài hướng dẫn đầy đủ: https://bachphong.github.io/tram-meo-tech-ai/posts/05-kinh-nghiem-san-sale-do-cong-nghe-cuoi-nam/
+👉 Ổ cứng SSD NVMe PCIe Gen4 1TB (Tốc độ cao, nâng cấp PC/Laptop) (~1.450.000đ - 1.850.000đ): https://bachphong.github.io/tram-meo-tech-ai/go/ssd-nvme-1tb/
+👉 Đèn treo màn hình chống chói bảo vệ mắt (có chỉnh nhiệt độ màu) (~290.000đ - 490.000đ): https://bachphong.github.io/tram-meo-tech-ai/go/den-treo-man-hinh/
+👉 Hub chuyển đổi USB-C 7-in-1 vỏ nhôm (HDMI 4K, PD 100W, USB 3.0) (~250.000đ - 420.000đ): https://bachphong.github.io/tram-meo-tech-ai/go/hub-typec-7in1/
+👉 Bàn phím cơ 75% không dây 3 chế độ (Bluetooth / 2.4G / Dây) (~450.000đ - 850.000đ): https://bachphong.github.io/tram-meo-tech-ai/go/ban-phim-co-mini/

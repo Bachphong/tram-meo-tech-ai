@@ -15,6 +15,6 @@ Anh em hay gặp tình trạng này không? Bình luận bên dưới để mìn
 
 ---
 [BÌNH LUẬN GHIM — DÁN DƯỚI COMMENT ĐỂ KHÔNG BỊ BÓP TƯƠNG TÁC]
-📖 Xem bài hướng dẫn đầy đủ: [Link bài Blog: posts/03-cong-cu-ai-mien-phi-tang-nang-suat/]
-👉 Notion - Không gian ghi chú & quản lý công việc tích hợp AI (Miễn phí / Gói Plus): https://www.notion.so/
-👉 Canva - Thiết kế ảnh bìa, bài đăng Facebook & Instagram nhanh gọn (Miễn phí / Pro): https://www.canva.com/
+📖 Xem bài hướng dẫn đầy đủ: https://bachphong.github.io/tram-meo-tech-ai/posts/03-cong-cu-ai-mien-phi-tang-nang-suat/
+👉 Notion - Không gian ghi chú & quản lý công việc tích hợp AI (Miễn phí / Gói Plus): https://bachphong.github.io/tram-meo-tech-ai/go/notion-ai-workspace/
+👉 Canva - Thiết kế ảnh bìa, bài đăng Facebook & Instagram nhanh gọn (Miễn phí / Pro): https://bachphong.github.io/tram-meo-tech-ai/go/canva-pro-design/

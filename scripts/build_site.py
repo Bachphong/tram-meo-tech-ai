@@ -333,8 +333,8 @@ def page_shell(site: dict, title: str, content_html: str, rel_root: str = ".", a
 
 
 def build_site() -> None:
-    site = json.loads((CONFIG_DIR / "site.json").read_text(encoding="utf-8"))
-    aff_data = json.loads((CONFIG_DIR / "affiliate_links.json").read_text(encoding="utf-8"))
+    site = json.loads((CONFIG_DIR / "site.json").read_text(encoding="utf-8-sig"))
+    aff_data = json.loads((CONFIG_DIR / "affiliate_links.json").read_text(encoding="utf-8-sig"))
     aff_links: dict = aff_data.get("links", {})
 
     if DOCS_DIR.exists():

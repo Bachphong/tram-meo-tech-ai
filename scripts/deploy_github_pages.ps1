@@ -40,20 +40,22 @@ $ghUser = (gh api user --jq .login).Trim()
 if (-not $ghUser) {
     Write-Error "Không lấy được tên tài khoản GitHub."
 }
-$liveUrl = "https://$ghUser.github.io/$RepoName"
+$liveUrl = "https://$($ghUser.ToLower()).github.io/$RepoName"
 Write-Host "Tài khoản GitHub: $ghUser | URL dự kiến: $liveUrl" -ForegroundColor Green
 
 Write-Host "2/5 Cập nhật base_url trong config/site.json và build lại web..." -ForegroundColor Cyan
 $sitePath = Join-Path $root "config\site.json"
 $siteObj = Get-Content $sitePath -Raw -Encoding UTF8 | ConvertFrom-Json
 $siteObj.base_url = $liveUrl
-$siteObj | ConvertTo-Json -Depth 10 | Set-Content $sitePath -Encoding UTF8
+$utf8NoBom = New-Object System.Text.UTF8Encoding($false)
+[System.IO.File]::WriteAllText($sitePath, ($siteObj | ConvertTo-Json -Depth 10), $utf8NoBom)
 python scripts/run_all.py
 
 Write-Host "3/5 Khởi tạo Git & commit..." -ForegroundColor Cyan
 if (-not (Test-Path ".git")) {
     git init -b main
 }
+$ErrorActionPreference = "Continue"
 if (-not (git config user.name)) {
     git config user.name $ghUser
 }
@@ -76,10 +78,9 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 Write-Host "5/5 Bật GitHub Pages từ thư mục /docs..." -ForegroundColor Cyan
-try {
-    gh api -X POST "repos/$ghUser/$RepoName/pages" -f source[branch]=main -f source[path]=/docs | Out-Null
-} catch {
-    gh api -X PUT "repos/$ghUser/$RepoName/pages" -f source[branch]=main -f source[path]=/docs | Out-Null
+gh api -X POST "repos/$ghUser/$RepoName/pages" -f "source[branch]=main" -f "source[path]=/docs" 2>$null | Out-Null
+if ($LASTEXITCODE -ne 0) {
+    gh api -X PUT "repos/$ghUser/$RepoName/pages" -f "source[branch]=main" -f "source[path]=/docs" 2>$null | Out-Null
 }
 
 Write-Host "`nHOÀN TẤT! Website của anh sẽ hoạt động sau khoảng 1-2 phút tại:" -ForegroundColor Green
