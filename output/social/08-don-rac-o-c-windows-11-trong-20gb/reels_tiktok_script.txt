@@ -1,0 +1,16 @@
+KỊCH BẢN VIDEO NGẮN (REELS / TIKTOK — 45 GIÂY)
+Chủ đề: Ổ C Báo Đỏ Trên Windows 11? 4 Cách Dọn Trống Ngay 10–20GB Không Mất Dữ Liệu
+Ảnh bìa gợi ý: assets/images/cover-windows-speed.jpg
+
+[00:00 - 00:04 | HOOK — CHỮ TO GIỮA MÀN HÌNH]
+Lời thoại: "Ổ C báo đỏ lòm? 3 lệnh có sẵn trên Windows 11 dọn sạch 20GB không mất dữ liệu!"
+Hình ảnh: Quay cận cảnh màn hình máy tính / góc bàn làm việc thật.
+
+[00:05 - 00:35 | NỘI DUNG CHÍNH — 3 Ý GỌN]
+- Ý 1: Bước 1: Dùng Disk Cleanup xóa bản sao lưu Windows Update cũ
+- Ý 2: Bấm phím `Windows`, gõ Disk Cleanup và mở lên (chọn ổ `C:`).
+- Ý 3: Bấm nút Clean up system files ở góc dưới bên trái.
+Gợi ý dựng: Mỗi ý hiện chữ nổi 3-5 chữ + quay màn hình thao tác thực tế.
+
+[00:36 - 00:45 | KÊU GỌI HÀNH ĐỘNG (CTA)]
+Lời thoại: "Anh em muốn mình gửi danh sách chi tiết và link đồ chuẩn giá thì bấm lưu video hoặc xem ngay trong phần Bio / bình luận ghim nhé!"

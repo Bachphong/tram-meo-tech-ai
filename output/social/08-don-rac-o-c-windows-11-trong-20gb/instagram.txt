@@ -1,0 +1,15 @@
+Ổ C Windows 11 đỏ lòm làm máy đơ lag? Làm đúng 4 bước này trống ngay 10–20GB!
+
+Hướng dẫn 4 bước dọn sạch file rác cập nhật Windows Update, file tạm Temp và bộ nhớ đệm an toàn tuyệt đối mà không cần cài phần mềm lạ.
+
+Tóm tắt nhanh:
+✅ Bước 1: Dùng Disk Cleanup xóa bản sao lưu Windows Update cũ
+✅ Bấm phím `Windows`, gõ Disk Cleanup và mở lên (chọn ổ `C:`).
+✅ Bấm nút Clean up system files ở góc dưới bên trái.
+✅ Tích chọn Windows Update Cleanup, Temporary Internet Files, Delivery Optimization Files và Recycle Bin rồi bấm OK.
+✅ Riêng mục *Windows Update Cleanup* thường giải phóng ngay từ 3GB đến 15GB.
+
+💾 Lưu lại bài này để dùng lúc cần!
+🔗 Xem danh sách công cụ & phụ kiện chuẩn giá tại Link trên Bio.
+
+#windows11 #donracoc #meomaytinh #ssdnvme #trammeotechai

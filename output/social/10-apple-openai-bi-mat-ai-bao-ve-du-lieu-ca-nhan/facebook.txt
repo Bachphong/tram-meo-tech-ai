@@ -1,0 +1,19 @@
+Các hãng công nghệ đang kiện nhau gay gắt vì dữ liệu AI — người dùng bình thường cần làm gì ngay?
+
+Tóm tắt nhanh tranh cãi quyền riêng tư & dữ liệu AI mới nhất cuối năm 2026 và 3 nguyên tắc vàng khi dùng ChatGPT, Gemini, Claude trong công việc.
+
+Điểm chính rút gọn cho anh em:
+✅ 1. Tắt quyền dùng lịch sử chat để huấn luyện mô hình
+✅ 2. Che thông tin định danh trước khi dán vào AI
+✅ 3. Lưu trữ tài liệu quan trọng song song cả Cloud lẫn ổ cứng nội bộ
+
+Anh em hay gặp tình trạng này không? Bình luận bên dưới để mình gửi chi tiết hoặc gợi ý cấu hình phù hợp nhé!
+
+#tincongnghe #ai2026 #baomat #chatgpt #gemini #trammeotechai
+
+---
+[BÌNH LUẬN GHIM — DÁN DƯỚI COMMENT ĐỂ KHÔNG BỊ BÓP TƯƠNG TÁC]
+📖 Xem bài hướng dẫn đầy đủ: https://bachphong.github.io/tram-meo-tech-ai/posts/10-apple-openai-bi-mat-ai-bao-ve-du-lieu-ca-nhan/
+👉 Notion - Không gian ghi chú & quản lý công việc tích hợp AI (Miễn phí / Gói Plus): https://bachphong.github.io/tram-meo-tech-ai/go/notion-ai-workspace/
+👉 Canva - Thiết kế ảnh bìa, bài đăng Facebook & Instagram nhanh gọn (Miễn phí / Pro): https://bachphong.github.io/tram-meo-tech-ai/go/canva-pro-design/
+👉 Ổ Cứng SSD NVMe KIOXIA Exceria G3 PLUS 1TB/2TB Gen 4 (5000MB/s, BH 5 Năm — Mall) (Từ ~1.5tr - 5.75tr (tùy bản 1TB/2TB)): https://bachphong.github.io/tram-meo-tech-ai/go/ssd-nvme-1tb/

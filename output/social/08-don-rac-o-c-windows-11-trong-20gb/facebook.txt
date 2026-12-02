@@ -1,0 +1,20 @@
+Ổ C Windows 11 đỏ lòm làm máy đơ lag? Làm đúng 4 bước này trống ngay 10–20GB!
+
+Hướng dẫn 4 bước dọn sạch file rác cập nhật Windows Update, file tạm Temp và bộ nhớ đệm an toàn tuyệt đối mà không cần cài phần mềm lạ.
+
+Điểm chính rút gọn cho anh em:
+✅ Bước 1: Dùng Disk Cleanup xóa bản sao lưu Windows Update cũ
+✅ Bấm phím `Windows`, gõ Disk Cleanup và mở lên (chọn ổ `C:`).
+✅ Bấm nút Clean up system files ở góc dưới bên trái.
+✅ Tích chọn Windows Update Cleanup, Temporary Internet Files, Delivery Optimization Files và Recycle Bin rồi bấm OK.
+✅ Riêng mục *Windows Update Cleanup* thường giải phóng ngay từ 3GB đến 15GB.
+
+Anh em hay gặp tình trạng này không? Bình luận bên dưới để mình gửi chi tiết hoặc gợi ý cấu hình phù hợp nhé!
+
+#windows11 #donracoc #meomaytinh #ssdnvme #trammeotechai
+
+---
+[BÌNH LUẬN GHIM — DÁN DƯỚI COMMENT ĐỂ KHÔNG BỊ BÓP TƯƠNG TÁC]
+📖 Xem bài hướng dẫn đầy đủ: https://bachphong.github.io/tram-meo-tech-ai/posts/08-don-rac-o-c-windows-11-trong-20gb/
+👉 Ổ Cứng SSD NVMe KIOXIA Exceria G3 PLUS 1TB/2TB Gen 4 (5000MB/s, BH 5 Năm — Mall) (Từ ~1.5tr - 5.75tr (tùy bản 1TB/2TB)): https://bachphong.github.io/tram-meo-tech-ai/go/ssd-nvme-1tb/
+👉 RAM PC OCPC XT II Black 16GB DDR4 3200MHz Có Tản Nhiệt (BH 36 Tháng) (Tham khảo ~3.090.000đ (xem mã giảm)): https://bachphong.github.io/tram-meo-tech-ai/go/ram-ddr4-16gb/

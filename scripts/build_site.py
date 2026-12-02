@@ -293,17 +293,51 @@ def md_to_html(md_text: str) -> str:
     return "\n".join(out)
 
 
-def page_shell(site: dict, title: str, content_html: str, rel_root: str = ".", active: str = "home") -> str:
+def page_shell(
+    site: dict,
+    title: str,
+    content_html: str,
+    rel_root: str = ".",
+    active: str = "home",
+    description: str | None = None,
+    canonical_path: str = "",
+    og_image: str = "",
+    og_type: str = "website",
+    json_ld: str = "",
+) -> str:
     site_name = html.escape(site["site_name"])
-    desc = html.escape(site["description"])
+    base_url = site["base_url"].rstrip("/")
+    desc = html.escape(description or site["description"])
+    full_title = f"{html.escape(title)} — {site_name}" if title != "Trang chủ" else f"{site_name} — {html.escape(site['tagline'])}"
+    canonical = f"{base_url}/{canonical_path.lstrip('/')}" if canonical_path else f"{base_url}/"
+    img_url = f"{base_url}/assets/images/{og_image}" if og_image else f"{base_url}/assets/images/cover-windows-speed.jpg"
+    social = site.get("social", {})
+    fb_url = html.escape(social.get("facebook", "https://www.facebook.com/profile.php?id=61597289512592"))
+    tt_url = html.escape(social.get("tiktok", "https://www.tiktok.com/@bachtinhphong93"))
+    yt_url = html.escape(social.get("youtube", "https://www.youtube.com/channel/UCwRalr0sehpY4gZFPqZWzEQ"))
+    ld_tag = f'\n  <script type="application/ld+json">{json_ld}</script>' if json_ld else ""
     return f"""<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{html.escape(title)} — {site_name}</title>
+  <title>{full_title}</title>
   <meta name="description" content="{desc}">
-  <link rel="stylesheet" href="{rel_root}/assets/style.css">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="{canonical}">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:type" content="{og_type}">
+  <meta property="og:site_name" content="{site_name}">
+  <meta property="og:title" content="{full_title}">
+  <meta property="og:description" content="{desc}">
+  <meta property="og:url" content="{canonical}">
+  <meta property="og:image" content="{img_url}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{full_title}">
+  <meta name="twitter:description" content="{desc}">
+  <meta name="twitter:image" content="{img_url}">
+  <link rel="alternate" type="application/rss+xml" title="{site_name} RSS" href="{base_url}/rss.xml">
+  <link rel="stylesheet" href="{rel_root}/assets/style.css">{ld_tag}
 </head>
 <body>
   <header class="topbar">
@@ -314,7 +348,9 @@ def page_shell(site: dict, title: str, content_html: str, rel_root: str = ".", a
       </a>
       <nav class="nav">
         <a href="{rel_root}/index.html" class="{'active' if active == 'home' else ''}">Bài viết</a>
-        <a href="{rel_root}/deals/index.html" class="{'active' if active == 'deals' else ''}">Kho Deal & Công cụ</a>
+        <a href="{rel_root}/deals/index.html" class="{'active' if active == 'deals' else ''}">Kho Deal Shopee</a>
+        <a href="{fb_url}" target="_blank" rel="noopener">Fanpage</a>
+        <a href="{tt_url}" target="_blank" rel="noopener">TikTok</a>
       </nav>
     </div>
   </header>
@@ -324,7 +360,14 @@ def page_shell(site: dict, title: str, content_html: str, rel_root: str = ".", a
   <footer>
     <div class="container">
       <div><strong>{site_name}</strong> — {html.escape(site['tagline'])}</div>
-      <div style="margin-top:8px;font-size:0.82rem;">{html.escape(site['disclosure'])}</div>
+      <div style="margin-top:10px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap;font-weight:600;">
+        <a href="{fb_url}" target="_blank" rel="noopener">Facebook Fanpage</a>
+        <a href="{tt_url}" target="_blank" rel="noopener">TikTok @bachtinhphong93</a>
+        <a href="{yt_url}" target="_blank" rel="noopener">YouTube Shorts</a>
+        <a href="{rel_root}/deals/index.html">Kho Deal Chọn Lọc</a>
+        <a href="{rel_root}/sitemap.xml">Sitemap</a>
+      </div>
+      <div style="margin-top:10px;font-size:0.82rem;">{html.escape(site['disclosure'])}</div>
     </div>
   </footer>
 </body>
@@ -412,6 +455,19 @@ def build_site() -> None:
               {''.join(deal_items_html)}
             </section>"""
 
+        related_links = []
+        for other in posts:
+            if other["slug"] != post["slug"] and len(related_links) < 3:
+                related_links.append(
+                    f'<li><a href="../{html.escape(other["slug"])}/">{html.escape(other["title"])}</a></li>'
+                )
+        related_html = ""
+        if related_links:
+            related_html = f"""<section class="deal-box" style="margin-top:24px;">
+              <h3>Bài viết hữu ích liên quan</h3>
+              <ul style="margin:8px 0 0;padding-left:20px;">{''.join(related_links)}</ul>
+            </section>"""
+
         article_html = f"""
         <article class="article-wrap">
           <div class="badge">{html.escape(post['category'])}</div>
@@ -422,12 +478,38 @@ def build_site() -> None:
             {md_to_html(post['body_md'])}
           </div>
           {deals_section}
+          {related_html}
           <div class="disclosure">{html.escape(site['disclosure'])}</div>
           <p style="margin-top:22px;"><a href="../../index.html">&larr; Quay lại danh sách bài viết</a></p>
         </article>
         """
+        base_url = site["base_url"].rstrip("/")
+        article_ld = json.dumps(
+            {
+                "@context": "https://schema.org",
+                "@type": "Article",
+                "headline": post["title"],
+                "description": post["summary"] or site["description"],
+                "datePublished": post["date"],
+                "author": {"@type": "Organization", "name": site["site_name"]},
+                "image": f"{base_url}/assets/images/{post['image']}" if post["image"] else f"{base_url}/assets/images/cover-windows-speed.jpg",
+                "mainEntityOfPage": f"{base_url}/posts/{post['slug']}/",
+            },
+            ensure_ascii=False,
+        )
         (post_dir / "index.html").write_text(
-            page_shell(site, post["title"], article_html, rel_root="../..", active="home"),
+            page_shell(
+                site,
+                post["title"],
+                article_html,
+                rel_root="../..",
+                active="home",
+                description=post["summary"],
+                canonical_path=f"posts/{post['slug']}/",
+                og_image=post["image"],
+                og_type="article",
+                json_ld=article_ld,
+            ),
             encoding="utf-8",
         )
 
@@ -497,11 +579,49 @@ def build_site() -> None:
     </section>
     """
     (DOCS_DIR / "index.html").write_text(
-        page_shell(site, "Trang chủ", home_html, rel_root=".", active="home"),
+        page_shell(site, "Trang chủ", home_html, rel_root=".", active="home", canonical_path=""),
         encoding="utf-8",
     )
 
-    print(f"[OK] Đã build website vào docs/ ({len(posts)} bài viết, {len(aff_links)} link Affiliate).")
+    # 5. Generate sitemap.xml, robots.txt, and rss.xml for Google / Bing organic discovery
+    base_url = site["base_url"].rstrip("/")
+    sitemap_urls = [
+        f"  <url><loc>{base_url}/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{base_url}/deals/</loc><changefreq>daily</changefreq><priority>0.9</priority></url>",
+    ]
+    rss_items = []
+    for post in posts:
+        p_url = f"{base_url}/posts/{post['slug']}/"
+        lastmod = f"<lastmod>{post['date']}</lastmod>" if post["date"] else ""
+        sitemap_urls.append(f"  <url><loc>{p_url}</loc>{lastmod}<changefreq>weekly</changefreq><priority>0.8</priority></url>")
+        rss_items.append(
+            f"    <item><title>{html.escape(post['title'])}</title><link>{p_url}</link>"
+            f"<guid>{p_url}</guid><description>{html.escape(post['summary'])}</description></item>"
+        )
+
+    sitemap_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(sitemap_urls)
+        + "\n</urlset>\n"
+    )
+    (DOCS_DIR / "sitemap.xml").write_text(sitemap_xml, encoding="utf-8")
+
+    robots_txt = f"User-agent: *\nAllow: /\nDisallow: /go/\nSitemap: {base_url}/sitemap.xml\n"
+    (DOCS_DIR / "robots.txt").write_text(robots_txt, encoding="utf-8")
+
+    rss_xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0"><channel>\n'
+        f"  <title>{html.escape(site['site_name'])}</title>\n"
+        f"  <link>{base_url}/</link>\n"
+        f"  <description>{html.escape(site['description'])}</description>\n"
+        + "\n".join(rss_items)
+        + "\n</channel></rss>\n"
+    )
+    (DOCS_DIR / "rss.xml").write_text(rss_xml, encoding="utf-8")
+
+    print(f"[OK] Đã build website + SEO (sitemap/robots/rss) vào docs/ ({len(posts)} bài viết, {len(aff_links)} link Affiliate).")
 
 
 if __name__ == "__main__":

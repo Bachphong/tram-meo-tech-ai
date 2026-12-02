@@ -169,13 +169,7 @@ async def _edge_synth(text: str, out_mp3: Path) -> None:
 
 
 def synth_tts(text: str, out_mp3: Path) -> bool:
-    """Trả về True nếu dùng edge_tts (đã chỉnh tốc độ), False nếu dùng gTTS (cần atempo=1.22)."""
-    try:
-        asyncio.run(_edge_synth(text, out_mp3))
-        if out_mp3.exists() and out_mp3.stat().st_size > 500:
-            return True
-    except Exception:
-        pass
+    """Dùng gTTS tiếng Việt + ffmpeg atempo=1.22 ổn định, không bao giờ treo websocket."""
     from gtts import gTTS
     raw_mp3 = out_mp3.with_suffix(".raw.mp3")
     gTTS(text=text, lang="vi", slow=False).save(str(raw_mp3))
